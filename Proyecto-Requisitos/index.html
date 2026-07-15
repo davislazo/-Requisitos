@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador de Requisitos</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+
+    <header>
+
+        <h2><i class="fa-solid fa-code"></i> Analizador de Requisitos</h2>
+
+        <nav>
+
+            <a href="#inicio">Inicio</a>
+
+            <a href="#caotico">Requisito</a>
+
+            <a href="#funcionales">No Funcionales</a>
+
+            <a href="#historias">Historias</a>
+
+            <a href="#gherkin">Gherkin</a>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section id="inicio" class="hero">
+
+        <div class="contenido">
+
+            <h1>Transformador de Requisitos</h1>
+
+            <p>
+
+                Convierte un requisito caótico en requisitos técnicos,
+                historias de usuario y criterios Gherkin.
+
+            </p>
+
+            <a href="#caotico" class="boton">
+
+                Comenzar
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- REQUISITO -->
+
+    <section id="caotico">
+
+        <h2>
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            Requisito Caótico
+
+        </h2>
+
+        <div class="card">
+
+            <p>
+
+                "Dev, quiero que los choferes vean viajes cercanos en tiempo
+                real, pero que sea seguro y no se roben los datos. Y que si
+                aceptan, les diga la ruta más corta para no gastar gasolina.
+                Ah, y que la app no se trabe si hay 1,000 personas al mismo
+                tiempo."
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- REQUISITOS -->
+
+    <section id="funcionales">
+
+        <h2>
+
+            <i class="fa-solid fa-list-check"></i>
+
+            Requisitos No Funcionales
+
+        </h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Seguridad</h3>
+                <p>Cifrado SSL para proteger los datos.</p>
+            </div>
+
+            <div class="card">
+                <h3>Rendimiento</h3>
+                <p>Procesar más de 1000 usuarios simultáneamente.</p>
+            </div>
+
+            <div class="card">
+                <h3>Disponibilidad</h3>
+                <p>Servicio disponible el 99.9% del tiempo.</p>
+            </div>
+
+            <div class="card">
+                <h3>Escalabilidad</h3>
+                <p>Capacidad de crecimiento sin afectar el rendimiento.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORIAS -->
+
+    <section id="historias">
+
+        <h2>
+
+            <i class="fa-solid fa-user"></i>
+
+            Historias de Usuario
+
+        </h2>
+
+        <div class="card">
+
+            <h3>Historia #1</h3>
+
+            <p>
+
+                <strong>COMO:</strong> Chofer
+
+            </p>
+
+            <p>
+
+                <strong>QUIERO:</strong> Ver los viajes cercanos en tiempo real.
+
+            </p>
+
+            <p>
+
+                <strong>PARA:</strong> Aceptar el viaje más conveniente.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Historia #2</h3>
+
+            <p>
+
+                <strong>COMO:</strong> Chofer
+
+            </p>
+
+            <p>
+
+                <strong>QUIERO:</strong> Ver la ruta más corta.
+
+            </p>
+
+            <p>
+
+                <strong>PARA:</strong> Ahorrar combustible y tiempo.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- GHERKIN -->
+
+    <section id="gherkin">
+
+        <h2>
+
+            <i class="fa-solid fa-file-lines"></i>
+
+            Criterios Gherkin
+
+        </h2>
+
+        <div class="card">
+
+<pre>
+Escenario: Mostrar viajes cercanos
+
+Dado que el chofer ha iniciado sesión
+
+Cuando existan viajes disponibles
+
+Entonces el sistema mostrará
+los viajes más cercanos.
+</pre>
+
+        </div>
+
+        <div class="card">
+
+<pre>
+Escenario: Mostrar ruta óptima
+
+Dado que el chofer acepta un viaje
+
+Cuando el viaje sea confirmado
+
+Entonces el sistema mostrará
+la ruta más corta.
+</pre>
+
+        </div>
+
+    </section>
+
+    <!-- PIE -->
+
+    <footer>
+
+        Proyecto Integrador © 2026
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
